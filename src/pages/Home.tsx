@@ -183,7 +183,7 @@ export const HomePage: React.FC = () => {
             </h3>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             {/* BananaTalk */}
             <FeaturedCard
               emoji="🌍"
@@ -228,6 +228,29 @@ export const HomePage: React.FC = () => {
               appStore={STORE_LINKS.tezsell.ios}
               playStore={STORE_LINKS.tezsell.android}
               accent="orange"
+            />
+
+            {/* BananaHire */}
+            <FeaturedCard
+              emoji="🎤"
+              name="BananaHire"
+              tagline={tx({
+                en: "AI interview coach · 7 languages",
+                ko: "AI 면접 코치 · 7개 언어",
+                uz: "AI intervyu murabbiyi · 7 til",
+              })}
+              description={tx({
+                en: "Practice job and university admissions interviews in a second language, by voice or text. AI feedback on content, grammar, etiquette, pronunciation, and pace — in your own language. Live on the App Store; Android in closed testing.",
+                ko: "외국어로 보는 취업·대학 입시 면접을 음성 또는 텍스트로 연습하세요. 내용, 문법, 면접 예절, 발음, 말하기 속도에 대한 AI 피드백을 모국어로 제공합니다. App Store에서 운영 중, Android는 비공개 테스트 중.",
+                uz: "Ikkinchi tilda ishga kirish va universitetga qabul intervyularini ovoz yoki matn bilan mashq qiling. Mazmun, grammatika, odob, talaffuz va nutq tezligi bo'yicha AI fikr-mulohazasi — o'z ona tilingizda. App Store'da faol; Android yopiq testda.",
+              })}
+              metric={tx({ en: "Live", ko: "라이브", uz: "Faol" })}
+              metricLabel={tx({ en: "on the App Store", ko: "App Store", uz: "App Store'da" })}
+              stack={["Flutter", "Node.js", "MongoDB", "Claude API", "Azure AI Speech"]}
+              website="https://bananahire.com"
+              appStore={STORE_LINKS.bananahire.ios}
+              playStore={STORE_LINKS.bananahire.android}
+              accent="yellow"
             />
           </div>
 
@@ -372,7 +395,7 @@ interface FeaturedCardProps {
   website?: string;
   appStore?: string;
   playStore?: string;
-  accent: "blue" | "orange";
+  accent: "blue" | "orange" | "yellow";
 }
 
 const accentStyles = {
@@ -385,6 +408,11 @@ const accentStyles = {
     card: "bg-gradient-to-br from-orange-50 to-amber-50 dark:from-gray-800 dark:to-orange-900/20 border-orange-200 dark:border-orange-800",
     metric: "text-orange-700 dark:text-orange-400",
     cta: "bg-orange-600 hover:bg-orange-700",
+  },
+  yellow: {
+    card: "bg-gradient-to-br from-yellow-50 to-amber-50 dark:from-gray-800 dark:to-yellow-900/20 border-yellow-200 dark:border-yellow-800",
+    metric: "text-yellow-700 dark:text-yellow-400",
+    cta: "bg-yellow-700 hover:bg-yellow-800",
   },
 };
 

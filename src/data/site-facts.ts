@@ -69,4 +69,12 @@ export const STORE_LINKS = {
     ios: "https://apps.apple.com/kr/app/tezsell/id6755512731?l=en-GB",
     android: "https://play.google.com/store/apps/details?id=uz.tezsell.app",
   },
+  // BananaHire: live on the App Store since 2026-11-26. The Android app is
+  // still in Google Play closed testing (checked 2026-12-05), so there is no
+  // public Play link yet. Add `android` here once production access opens and
+  // the cards pick it up by themselves.
+  bananahire: {
+    ios: "https://apps.apple.com/app/id6837919510",
+    android: undefined as string | undefined,
+  },
 } as const;

@@ -34,6 +34,12 @@ const ACCENT = {
     cta: "bg-orange-600 hover:bg-orange-700",
     ring: "ring-orange-200 dark:ring-orange-900/40",
   },
+  yellow: {
+    metric: "text-yellow-700 dark:text-yellow-400",
+    metricBg: "bg-yellow-50 dark:bg-yellow-900/20 border-yellow-200 dark:border-yellow-800",
+    cta: "bg-yellow-700 hover:bg-yellow-800",
+    ring: "ring-yellow-200 dark:ring-yellow-900/40",
+  },
   cyan: {
     metric: "text-cyan-700 dark:text-cyan-400",
     metricBg: "bg-cyan-50 dark:bg-cyan-900/20 border-cyan-200 dark:border-cyan-800",
@@ -50,14 +56,14 @@ export const LiveProjectsPage: React.FC = () => {
     <>
       <SEO
         title={tx({
-          en: "Live Projects — BananaTalk · TezSell · AI Buddy",
-          ko: "라이브 프로젝트 — BananaTalk · TezSell · AI Buddy",
-          uz: "Faol loyihalar — BananaTalk · TezSell · AI Buddy",
+          en: "Live Projects — BananaTalk · TezSell · BananaHire · AI Buddy",
+          ko: "라이브 프로젝트 — BananaTalk · TezSell · BananaHire · AI Buddy",
+          uz: "Faol loyihalar — BananaTalk · TezSell · BananaHire · AI Buddy",
         })}
         description={tx({
-          en: `Deep-dive into the production apps I've shipped — BananaTalk (${BANANATALK_USERS_DISPLAY} users), TezSell (live on iOS + Android), and AI Buddy chatbot.`,
-          ko: `직접 출시한 프로덕션 앱 상세 — BananaTalk (${BANANATALK_USERS_DISPLAY} 유저), TezSell (iOS·Android 운영 중), AI Buddy 챗봇.`,
-          uz: `Men chiqargan ishlab chiqarish ilovalari haqida batafsil — BananaTalk (${BANANATALK_USERS_DISPLAY} foydalanuvchi), TezSell (iOS va Android'da faol), AI Buddy chatbot.`,
+          en: `Deep-dive into the production apps I've shipped — BananaTalk (${BANANATALK_USERS_DISPLAY} users), TezSell (live on iOS + Android), BananaHire (AI interview coach on iOS), and AI Buddy chatbot.`,
+          ko: `직접 출시한 프로덕션 앱 상세 — BananaTalk (${BANANATALK_USERS_DISPLAY} 유저), TezSell (iOS·Android 운영 중), BananaHire (iOS AI 면접 코치), AI Buddy 챗봇.`,
+          uz: `Men chiqargan ishlab chiqarish ilovalari haqida batafsil — BananaTalk (${BANANATALK_USERS_DISPLAY} foydalanuvchi), TezSell (iOS va Android'da faol), BananaHire (iOS'dagi AI intervyu murabbiyi), AI Buddy chatbot.`,
         })}
         url="https://firdavs.dev/live-projects"
       />

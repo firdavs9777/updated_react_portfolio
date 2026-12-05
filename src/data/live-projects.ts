@@ -1,6 +1,6 @@
 // src/data/live-projects.ts
 //
-// The two shipped products featured on /live-projects. Store URLs come from
+// The shipped products featured on /live-projects. Store URLs come from
 // site-facts so a changed link is corrected in one place.
 
 import type { LiveProjectEntry } from "../types";
@@ -105,6 +105,53 @@ export const liveProjects: LiveProjectEntry[] = [
     iosUrl: STORE_LINKS.tezsell.ios,
     androidUrl: STORE_LINKS.tezsell.android,
     accent: "orange",
+  },
+  {
+    id: "bananahire",
+    emoji: "🎤",
+    name: "BananaHire",
+    tagline: {
+      en: "AI interview coach · iOS · 7 languages",
+      ko: "AI 면접 코치 · iOS · 7개 언어",
+      uz: "AI intervyu murabbiyi · iOS · 7 til",
+    },
+    metric: {
+      en: "Live on the App Store",
+      ko: "App Store 출시",
+      uz: "App Store'da faol",
+    },
+    metricLabel: {
+      en: "iOS live · Android in closed testing on Google Play",
+      ko: "iOS 운영 중 · Android는 Google Play 비공개 테스트 중",
+      uz: "iOS'da faol · Android Google Play'da yopiq testda",
+    },
+    problem: {
+      en: "Interviewing in a second language means being judged on grammar, etiquette, and delivery on top of the answer itself — and there is nowhere to rehearse that and get feedback you fully understand.",
+      ko: "외국어로 면접을 보면 답변 내용뿐 아니라 문법, 면접 예절, 전달력까지 평가받습니다. 하지만 이를 연습하고 온전히 이해할 수 있는 피드백을 받을 곳은 마땅치 않습니다.",
+      uz: "Ikkinchi tilda intervyu topshirganda nafaqat javobingiz, balki grammatika, intervyu odobi va nutqingiz ham baholanadi. Buni mashq qilib, to'liq tushunarli fikr-mulohaza oladigan joy esa yo'q.",
+    },
+    solution: {
+      en: "An AI interview coach: mock job interviews in 7 languages plus university admissions interviews, answered by voice or text. The AI asks the questions and follow-ups, then grades the whole interview — content, grammar, interview etiquette, pronunciation, and pace — with the report written in your own language.",
+      ko: "AI 면접 코치: 7개 언어의 모의 취업 면접과 대학 입시 면접을 음성 또는 텍스트로 연습합니다. AI가 질문과 꼬리 질문을 던지고 면접 전체를 평가합니다 — 내용, 문법, 면접 예절, 발음, 말하기 속도까지. 리포트는 사용자의 모국어로 제공됩니다.",
+      uz: "AI intervyu murabbiyi: 7 tilda ishga kirish intervyulari hamda universitetga qabul intervyulari, javobni ovoz yoki matn bilan berasiz. AI savollar va qo'shimcha savollar beradi, so'ng butun intervyuni baholaydi — mazmun, grammatika, intervyu odobi, talaffuz va nutq tezligi. Hisobot o'z ona tilingizda yoziladi.",
+    },
+    results: {
+      en: "On the App Store since November 2026. Version 1.1 added university admissions interviews and voice answers with pronunciation feedback. Android is in closed testing on Google Play.",
+      ko: "2026년 11월부터 App Store에서 운영 중. 버전 1.1에서 대학 입시 면접과 발음 피드백이 포함된 음성 답변 기능을 추가했습니다. Android는 Google Play 비공개 테스트 중입니다.",
+      uz: "2026-yil noyabrdan beri App Store'da. 1.1 versiyada universitetga qabul intervyulari va talaffuz bo'yicha fikr-mulohazali ovozli javoblar qo'shildi. Android Google Play'da yopiq testda.",
+    },
+    role: {
+      en: "Full-Stack Developer · App, Backend, Web",
+      ko: "풀스택 개발자 · 앱, 백엔드, 웹",
+      uz: "Full-Stack Dasturchi · Ilova, Backend, Veb",
+    },
+    year: "2026-Present",
+    myStack: ["Flutter", "Riverpod", "go_router", "Dio", "In-App Purchase", "React", "TypeScript"],
+    backendStack: ["Node.js", "Express", "MongoDB", "Claude API", "Azure AI Speech"],
+    website: "https://bananahire.com",
+    iosUrl: STORE_LINKS.bananahire.ios,
+    androidUrl: STORE_LINKS.bananahire.android,
+    accent: "yellow",
   },
   {
     id: "ai-buddy-chatbot",

@@ -112,7 +112,7 @@ export interface LiveProjectEntry {
   iosUrl?: string;
   androidUrl?: string;
   github?: string;
-  accent: "blue" | "orange" | "cyan";
+  accent: "blue" | "orange" | "cyan" | "yellow";
 }
 
 export interface Translations {

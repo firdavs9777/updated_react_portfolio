@@ -139,6 +139,42 @@ export const projects: ProjectEntry[] = [
     image: "🛒",
   },
   {
+    id: "bananahire",
+    title: {
+      en: "BananaHire - AI Interview Coach",
+      ko: "BananaHire - AI 면접 코치",
+      uz: "BananaHire - AI Intervyu Murabbiyi",
+    },
+    description: {
+      en: "AI interview coach for people interviewing in a second language. Practice job interviews in 7 languages and university admissions interviews by voice or text, then get a report on content, grammar, interview etiquette, pronunciation, and pace in your own language. Live on the App Store; Android is in closed testing.",
+      ko: "외국어로 면접을 준비하는 사람들을 위한 AI 면접 코치입니다. 7개 언어의 취업 면접과 대학 입시 면접을 음성 또는 텍스트로 연습하고, 내용·문법·면접 예절·발음·말하기 속도에 대한 리포트를 모국어로 받을 수 있습니다. App Store에서 운영 중이며 Android는 비공개 테스트 중입니다.",
+      uz: "Ikkinchi tilda intervyuga tayyorlanayotganlar uchun AI intervyu murabbiyi. 7 tilda ishga kirish intervyulari va universitetga qabul intervyularini ovoz yoki matn bilan mashq qiling, so'ng mazmun, grammatika, intervyu odobi, talaffuz va nutq tezligi bo'yicha hisobotni o'z ona tilingizda oling. App Store'da faol; Android yopiq testda.",
+    },
+    role: {
+      en: "Full-Stack Developer",
+      ko: "풀스택 개발자",
+      uz: "Full-Stack Dasturchi",
+    },
+    year: "2026",
+    tech: [
+      "Flutter",
+      "Flutter Riverpod",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Claude API",
+      "Azure AI Speech",
+    ],
+    url: "https://bananahire.com",
+    iosUrl: STORE_LINKS.bananahire.ios,
+    androidUrl: STORE_LINKS.bananahire.android,
+    featured: true,
+    status: "completed",
+    image: "🎤",
+  },
+  {
     id: "la-international-airport-system",
     title: {
       en: "LA International Airport System",

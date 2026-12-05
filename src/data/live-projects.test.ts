@@ -10,10 +10,11 @@ describe("live projects data", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it("covers both shipped products", () => {
+  it("covers every shipped product", () => {
     const ids = liveProjects.map((p) => p.id);
     expect(ids).toContain("bananatalk");
     expect(ids).toContain("tezsell");
+    expect(ids).toContain("bananahire");
   });
 
   it("translates every LocaleText field into all three locales", () => {
